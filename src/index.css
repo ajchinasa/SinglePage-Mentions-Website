@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@font-face {
+    font-family: 'Grizzly Attack';
+    src: url('./fonts/GrizzlyAttack.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+.btn{
+    @apply   rounded-3xl font-bold cursor-pointer tracking-wider;
+}
+.btnFilled{
+    @apply  bg-#F25211 rounded-1 md:rounded-lg md:mr-7 tracking-wider;
+}
+.btnPlain{
+    @apply border-#F25211 border-2 rounded-1 md:rounded-lg text-#F25211 tracking-wider;
+}
+.FaCheck-container{
+    @apply h-16 w-16 ;
+}
+.list{
+    @apply flex items-start items-center mb-6;
+}
+.list-paragraph{
+    @apply text-28 md:text-22 break-words ;
+}
+.FaCheck{
+    @apply text-#085429 h-42.12px w-42.12px  md:h-14  md:w-14 bg-white p-2 rounded-lg mr-4 mt-1 ;
+}
+.box-container{
+    @apply border-1px rounded-2xl flex flex-1 flex-col mb-10 px-4 py-8 h-246.79px w-263px md:gap-y-3 md:h-342px md:w-365px border-#002B2B47 bg-gradient-to-r from-#002B2B47 to-#002B2B md:mb-0;
+}
+.box-icon{
+    @apply  rounded-lg h-37.47px w-37.47px p-2 mb-4 md:h-52px md:w-52px md:mb-0 ;
+}
+.box-paragraph{
+    @apply  h-86.47px w-239.94px mt-4 opacity-60 text-19  font-normal md:text-base md:h-120px md:w-333px md:mt-0;
+}
+.box-link{
+    @apply flex gap-x-8.65px items-center h-18px w-117px text-19 text-#F25211 font-normal pt-4 md:text-9 md:h-6 md:w-109px md:gap-x-3 md:pt-0;
+
+}
+
+/* What you benefit */
+.list-container{
+    @apply flex gap-x-4 py-3 px-4 rounded-2 border-2 mb-6 border-#002B2B47 w-full md:w-11/12 lg:w-4/5 xl:w-4/5 h-auto bg-#0080802E font-lato md:gap-x-4 md:border-1px md:rounded-2xl;
+
+}
+.list-icon{
+    @apply rounded-lg h-36.27px w-36.27px p-2 -ml-2 md:-ml-0 md:h-52px md:w-52px  md:p-4;
+}
+.aboutUs-list-container{
+    @apply  font-semibold  font-monserat text-24 md:text-14 whitespace-nowrap;
+}
+.aboutUs-ul{
+    @apply  text-xs flex flex-col gap-y-3 opacity-70  whitespace-nowrap w-full;
+}
+.aboutUs-li {
+    @apply  font-normal font-lato text-25 md:text-base;
+}
+
+
+  
+/* @font-face {
+    font-family: 'GrizzlyAttack';
+    src: url('../public/fonts/GrizzlyAttack.ttf')format('truetype');
+    font-weight: normal;
+    font-style: normal;
+} */
